@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprende las Reglas de Acentuación</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- SECCIÓN: MENÚ PRINCIPAL -->
+    <div id="home-section" class="section active">
+        <div class="container">
+            <div class="hero">
+                <h1 class="hero-title">✨ Aprende las Reglas de Acentuación ✨</h1>
+                <p class="hero-subtitle">Domina las tildes en español de forma divertida</p>
+            </div>
+            
+            <div class="menu-grid">
+                <button class="menu-card" onclick="navigateTo('teoria')" style="background: var(--color-bg-1)">
+                    <div class="menu-icon">📚</div>
+                    <h3>Aprende las Reglas</h3>
+                    <p>Conoce la teoría de acentuación</p>
+                </button>
+                
+                <button class="menu-card" onclick="navigateTo('practica')" style="background: var(--color-bg-2)">
+                    <div class="menu-icon">✏️</div>
+                    <h3>Practicar Ejercicios</h3>
+                    <p>Ejercicios básicos e intermedios</p>
+                </button>
+                
+                <button class="menu-card" onclick="navigateTo('diacritica')" style="background: var(--color-bg-3)">
+                    <div class="menu-icon">🎯</div>
+                    <h3>Tilde Diacrítica</h3>
+                    <p>Ejercicios especiales</p>
+                </button>
+                
+                <button class="menu-card" onclick="navigateTo('progreso')" style="background: var(--color-bg-4)">
+                    <div class="menu-icon">📊</div>
+                    <h3>Mi Progreso</h3>
+                    <p>Revisa tus estadísticas</p>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN: APRENDE LAS REGLAS -->
+    <div id="teoria-section" class="section">
+        <div class="container">
+            <button class="btn btn--secondary back-btn" onclick="navigateTo('home')">
+                ← Volver al Menú
+            </button>
+            
+            <h1 class="section-title">📚 Aprende las Reglas</h1>
+            
+            <div class="tabs">
+                <button class="tab-btn active" onclick="showTab('agudas')">Agudas</button>
+                <button class="tab-btn" onclick="showTab('graves')">Graves</button>
+                <button class="tab-btn" onclick="showTab('esdrujulas')">Esdrújulas</button>
+                <button class="tab-btn" onclick="showTab('sobreesdrujulas')">Sobresdrújulas</button>
+            </div>
+            
+            <!-- TAB: Agudas -->
+            <div id="tab-agudas" class="tab-content active" style="border-left: 4px solid #ff6b6b">
+                <h2 style="color: #ff6b6b">📍 Palabras Agudas</h2>
+                <div class="definition-box">
+                    <p class="definition">Palabras cuya sílaba tónica es la ÚLTIMA</p>
+                </div>
+                <div class="rule-box" style="background: rgba(255, 107, 107, 0.1); border-left: 4px solid #ff6b6b">
+                    <strong>⚡ Regla:</strong> Llevan tilde cuando terminan en N, S o VOCAL
+                </div>
+                <div class="examples-grid">
+                    <div class="examples-column">
+                        <h4>✅ Con tilde:</h4>
+                        <ul>
+                            <li>sofá</li>
+                            <li>café</li>
+                            <li>rubí</li>
+                            <li>camión</li>
+                            <li>además</li>
+                            <li>razón</li>
+                            <li>Perú</li>
+                            <li>acción</li>
+                            <li>canción</li>
+                        </ul>
+                    </div>
+                    <div class="examples-column">
+                        <h4>❌ Sin tilde:</h4>
+                        <ul>
+                            <li>amor</li>
+                            <li>reloj</li>
+                            <li>pared</li>
+                            <li>cantidad</li>
+                            <li>papel</li>
+                            <li>capaz</li>
+                            <li>avestruz</li>
+                            <li>virtud</li>
+                        </ul>
+                    </div>
+                </div>
+                <button class="btn btn--primary" onclick="navigateTo('practica')">Probar ejercicios →</button>
+            </div>
+            
+            <!-- TAB: Graves -->
+            <div id="tab-graves" class="tab-content" style="border-left: 4px solid #4dabf7">
+                <h2 style="color: #4dabf7">📍 Palabras Graves</h2>
+                <div class="definition-box">
+                    <p class="definition">Palabras cuya sílaba tónica es la PENÚLTIMA</p>
+                </div>
+                <div class="rule-box" style="background: rgba(77, 171, 247, 0.1); border-left: 4px solid #4dabf7">
+                    <strong>⚡ Regla:</strong> Llevan tilde cuando NO terminan en N, S o VOCAL
+                </div>
+                <div class="examples-grid">
+                    <div class="examples-column">
+                        <h4>✅ Con tilde:</h4>
+                        <ul>
+                            <li>lápiz</li>
+                            <li>cárcel</li>
+                            <li>débil</li>
+                            <li>árbol</li>
+                            <li>fértil</li>
+                            <li>ángel</li>
+                            <li>azúcar</li>
+                            <li>mástil</li>
+                        </ul>
+                    </div>
+                    <div class="examples-column">
+                        <h4>❌ Sin tilde:</h4>
+                        <ul>
+                            <li>casa</li>
+                            <li>examen</li>
+                            <li>coche</li>
+                            <li>joven</li>
+                            <li>mesa</li>
+                            <li>silla</li>
+                            <li>flores</li>
+                            <li>hermoso</li>
+                        </ul>
+                    </div>
+                </div>
+                <button class="btn btn--primary" onclick="navigateTo('practica')">Probar ejercicios →</button>
+            </div>
+            
+            <!-- TAB: Esdrújulas -->
+            <div id="tab-esdrujulas" class="tab-content" style="border-left: 4px solid #51cf66">
+                <h2 style="color: #51cf66">📍 Palabras Esdrújulas</h2>
+                <div class="definition-box">
+                    <p class="definition">Palabras cuya sílaba tónica es la ANTEPENÚLTIMA</p>
+                </div>
+                <div class="rule-box" style="background: rgba(81, 207, 102, 0.1); border-left: 4px solid #51cf66">
+                    <strong>⚡ Regla:</strong> SIEMPRE llevan tilde
+                </div>
+                <div class="examples-grid">
+                    <div class="examples-column">
+                        <h4>✅ Con tilde:</h4>
+                        <ul>
+                            <li>mágica</li>
+                            <li>pájaro</li>
+                            <li>música</li>
+                            <li>matemática</li>
+                            <li>sábado</li>
+                            <li>teléfono</li>
+                            <li>fútbol</li>
+                            <li>semáforo</li>
+                            <li>médico</li>
+                            <li>oxígeno</li>
+                        </ul>
+                    </div>
+                    <div class="examples-column">
+                        <h4>💡 Nota:</h4>
+                        <p style="color: var(--color-text-secondary); padding: var(--space-16); line-height: 1.6;">
+                            Las palabras esdrújulas SIEMPRE llevan tilde, sin excepciones. Son fáciles de identificar porque la fuerza de voz recae en la antepenúltima sílaba.
+                        </p>
+                    </div>
+                </div>
+                <button class="btn btn--primary" onclick="navigateTo('practica')">Probar ejercicios →</button>
+            </div>
+            
+            <!-- TAB: Sobresdrújulas -->
+            <div id="tab-sobreesdrujulas" class="tab-content" style="border-left: 4px solid #cc5de8">
+                <h2 style="color: #cc5de8">📍 Palabras Sobresdrújulas</h2>
+                <div class="definition-box">
+                    <p class="definition">Palabras cuya sílaba tónica es ANTERIOR a la antepenúltima</p>
+                </div>
+                <div class="rule-box" style="background: rgba(204, 93, 232, 0.1); border-left: 4px solid #cc5de8">
+                    <strong>⚡ Regla:</strong> SIEMPRE llevan tilde
+                </div>
+                <div class="examples-grid">
+                    <div class="examples-column">
+                        <h4>✅ Con tilde:</h4>
+                        <ul>
+                            <li>dígamelo</li>
+                            <li>tráigeselo</li>
+                            <li>cuéntamelo</li>
+                            <li>explícamelo</li>
+                            <li>rápidamente</li>
+                            <li>físicamente</li>
+                            <li>ágilmente</li>
+                        </ul>
+                    </div>
+                    <div class="examples-column">
+                        <h4>💡 Nota:</h4>
+                        <p style="color: var(--color-text-secondary); padding: var(--space-16); line-height: 1.6;">
+                            Las sobresdrújulas son palabras largas formadas generalmente por verbos con pronombres enclíticos o adverbios terminados en "-mente". Siempre llevan tilde.
+                        </p>
+                    </div>
+                </div>
+                <button class="btn btn--primary" onclick="navigateTo('practica')">Probar ejercicios →</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN: PRACTICAR EJERCICIOS -->
+    <div id="practica-section" class="section">
+        <div class="container">
+            <button class="btn btn--secondary back-btn" onclick="navigateTo('home')">
+                ← Volver al Menú
+            </button>
+            
+            <h1 class="section-title">✏️ Practicar Ejercicios</h1>
+            
+            <!-- Selector de nivel -->
+            <div id="level-selector">
+                <div class="level-cards">
+                    <button class="level-card" onclick="startPractice('basico')" style="background: var(--color-bg-2)">
+                        <div class="level-icon">🌟</div>
+                        <h3>Nivel Básico</h3>
+                        <p>10 ejercicios fundamentales</p>
+                    </button>
+                    <button class="level-card" onclick="startPractice('intermedio')" style="background: var(--color-bg-5)">
+                        <div class="level-icon">⭐</div>
+                        <h3>Nivel Intermedio</h3>
+                        <p>10 ejercicios más complejos</p>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Área de ejercicios -->
+            <div id="practice-area" class="hidden">
+                <div class="stats-bar">
+                    <div class="stat-item">
+                        <span class="stat-label">Ejercicio:</span>
+                        <span id="current-exercise" class="stat-value">1/10</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">✅ Correctas:</span>
+                        <span id="correct-count" class="stat-value">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">❌ Incorrectas:</span>
+                        <span id="incorrect-count" class="stat-value">0</span>
+                    </div>
+                </div>
+                
+                <div class="exercise-card">
+                    <p class="exercise-instruction">Escribe la palabra correctamente con tilde si corresponde:</p>
+                    <h2 id="word-display" class="word-display">---</h2>
+                    <input type="text" id="answer-input" class="form-control exercise-input" placeholder="Escribe tu respuesta aquí">
+                    
+                    <div id="feedback" class="feedback hidden">
+                        <div id="feedback-icon"></div>
+                        <div id="feedback-text"></div>
+                    </div>
+                    
+                    <div class="button-group">
+                        <button id="verify-btn" class="btn btn--primary btn--lg" onclick="verifyAnswer()">Verificar Respuesta</button>
+                        <button id="next-btn" class="btn btn--primary btn--lg hidden" onclick="nextExercise()">Siguiente Ejercicio →</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Resumen final -->
+            <div id="practice-summary" class="hidden">
+                <div class="summary-card">
+                    <h2>🎉 ¡Ejercicios Completados!</h2>
+                    <div class="summary-stats">
+                        <div class="summary-stat">
+                            <div class="summary-number" id="final-score">0/10</div>
+                            <div class="summary-label">Puntuación</div>
+                        </div>
+                        <div class="summary-stat">
+                            <div class="summary-number" id="final-percentage">0%</div>
+                            <div class="summary-label">Aciertos</div>
+                        </div>
+                    </div>
+                    <p id="motivational-message" class="motivational-message"></p>
+                    <div class="button-group">
+                        <button class="btn btn--primary" onclick="restartPractice()">Repetir Nivel</button>
+                        <button class="btn btn--secondary" onclick="backToLevelSelector()">Elegir Otro Nivel</button>
+                        <button class="btn btn--outline" onclick="navigateTo('home')">Volver al Menú</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN: TILDE DIACRÍTICA -->
+    <div id="diacritica-section" class="section">
+        <div class="container">
+            <button class="btn btn--secondary back-btn" onclick="navigateTo('home')">
+                ← Volver al Menú
+            </button>
+            
+            <h1 class="section-title">🎯 Tilde Diacrítica</h1>
+            
+            <div id="diacritica-theory">
+                <div class="theory-box">
+                    <h3>¿Qué es la tilde diacrítica?</h3>
+                    <p>La tilde diacrítica es aquella que se usa para diferenciar palabras que se escriben igual pero tienen significados distintos.</p>
+                </div>
+                
+                <h3 style="margin-top: var(--space-32); margin-bottom: var(--space-16);">📋 Tabla de Monosílabos</h3>
+                <div class="diacritica-table">
+                    <div class="table-header">
+                        <div>Con tilde</div>
+                        <div>Significado</div>
+                        <div>Sin tilde</div>
+                        <div>Significado</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-cell"><strong>tú</strong></div>
+                        <div class="table-cell">pronombre personal</div>
+                        <div class="table-cell"><strong>tu</strong></div>
+                        <div class="table-cell">posesivo</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-cell"><strong>él</strong></div>
+                        <div class="table-cell">pronombre personal</div>
+                        <div class="table-cell"><strong>el</strong></div>
+                        <div class="table-cell">artículo</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-cell"><strong>mí</strong></div>
+                        <div class="table-cell">pronombre personal</div>
+                        <div class="table-cell"><strong>mi</strong></div>
+                        <div class="table-cell">posesivo</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-cell"><strong>sí</strong></div>
+                        <div class="table-cell">afirmación</div>
+                        <div class="table-cell"><strong>si</strong></div>
+                        <div class="table-cell">condicional</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-cell"><strong>té</strong></div>
+                        <div class="table-cell">bebida</div>
+                        <div class="table-cell"><strong>te</strong></div>
+                        <div class="table-cell">pronombre</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-cell"><strong>dé</strong></div>
+                        <div class="table-cell">verbo dar</div>
+                        <div class="table-cell"><strong>de</strong></div>
+                        <div class="table-cell">preposición</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-cell"><strong>sé</strong></div>
+                        <div class="table-cell">verbo saber</div>
+                        <div class="table-cell"><strong>se</strong></div>
+                        <div class="table-cell">pronombre</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-cell"><strong>más</strong></div>
+                        <div class="table-cell">cantidad</div>
+                        <div class="table-cell"><strong>mas</strong></div>
+                        <div class="table-cell">pero</div>
+                    </div>
+                </div>
+                
+                <button class="btn btn--primary" style="margin-top: var(--space-32);" onclick="startDiacriticaPractice()">Comenzar Ejercicios →</button>
+            </div>
+            
+            <!-- Ejercicios de tilde diacrítica -->
+            <div id="diacritica-exercise" class="hidden">
+                <div class="stats-bar">
+                    <div class="stat-item">
+                        <span class="stat-label">Ejercicio:</span>
+                        <span id="diacritica-current" class="stat-value">1/8</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">✅ Correctas:</span>
+                        <span id="diacritica-correct" class="stat-value">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">❌ Incorrectas:</span>
+                        <span id="diacritica-incorrect" class="stat-value">0</span>
+                    </div>
+                </div>
+                
+                <div class="exercise-card">
+                    <p class="exercise-instruction">Completa la frase con la opción correcta:</p>
+                    <h2 id="diacritica-sentence" class="sentence-display">---</h2>
+                    
+                    <div id="diacritica-options" class="option-buttons">
+                        <!-- Opciones generadas dinámicamente -->
+                    </div>
+                    
+                    <div id="diacritica-feedback" class="feedback hidden">
+                        <div id="diacritica-feedback-icon"></div>
+                        <div id="diacritica-feedback-text"></div>
+                    </div>
+                    
+                    <button id="diacritica-next-btn" class="btn btn--primary btn--lg hidden" onclick="nextDiacriticaExercise()">Siguiente Ejercicio →</button>
+                </div>
+            </div>
+            
+            <!-- Resumen final tilde diacrítica -->
+            <div id="diacritica-summary" class="hidden">
+                <div class="summary-card">
+                    <h2>🎉 ¡Ejercicios Completados!</h2>
+                    <div class="summary-stats">
+                        <div class="summary-stat">
+                            <div class="summary-number" id="diacritica-final-score">0/8</div>
+                            <div class="summary-label">Puntuación</div>
+                        </div>
+                        <div class="summary-stat">
+                            <div class="summary-number" id="diacritica-final-percentage">0%</div>
+                            <div class="summary-label">Aciertos</div>
+                        </div>
+                    </div>
+                    <p id="diacritica-motivational" class="motivational-message"></p>
+                    <div class="button-group">
+                        <button class="btn btn--primary" onclick="restartDiacritica()">Repetir Ejercicios</button>
+                        <button class="btn btn--outline" onclick="navigateTo('home')">Volver al Menú</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN: MI PROGRESO -->
+    <div id="progreso-section" class="section">
+        <div class="container">
+            <button class="btn btn--secondary back-btn" onclick="navigateTo('home')">
+                ← Volver al Menú
+            </button>
+            
+            <h1 class="section-title">📊 Mi Progreso</h1>
+            
+            <div class="progress-grid">
+                <div class="progress-card" style="background: var(--color-bg-2)">
+                    <div class="progress-icon">📝</div>
+                    <div class="progress-number" id="total-exercises">0</div>
+                    <div class="progress-label">Total de ejercicios</div>
+                </div>
+                
+                <div class="progress-card" style="background: var(--color-bg-3)">
+                    <div class="progress-icon">🎯</div>
+                    <div class="progress-number" id="global-percentage">0%</div>
+                    <div class="progress-label">Aciertos globales</div>
+                </div>
+                
+                <div class="progress-card" style="background: var(--color-bg-1)">
+                    <div class="progress-icon">🌟</div>
+                    <div class="progress-number" id="basic-completed">0</div>
+                    <div class="progress-label">Nivel básico</div>
+                </div>
+                
+                <div class="progress-card" style="background: var(--color-bg-5)">
+                    <div class="progress-icon">⭐</div>
+                    <div class="progress-number" id="intermediate-completed">0</div>
+                    <div class="progress-label">Nivel intermedio</div>
+                </div>
+                
+                <div class="progress-card" style="background: var(--color-bg-6)">
+                    <div class="progress-icon">🎯</div>
+                    <div class="progress-number" id="diacritica-completed">0</div>
+                    <div class="progress-label">Tilde diacrítica</div>
+                </div>
+            </div>
+            
+            <div class="progress-bars-section">
+                <h3>Desglose por categoría</h3>
+                
+                <div class="progress-bar-item">
+                    <div class="progress-bar-label">
+                        <span>Nivel Básico</span>
+                        <span id="basic-bar-text">0%</span>
+                    </div>
+                    <div class="progress-bar-track">
+                        <div id="basic-bar" class="progress-bar-fill" style="width: 0%; background: #ffd43b;"></div>
+                    </div>
+                </div>
+                
+                <div class="progress-bar-item">
+                    <div class="progress-bar-label">
+                        <span>Nivel Intermedio</span>
+                        <span id="intermediate-bar-text">0%</span>
+                    </div>
+                    <div class="progress-bar-track">
+                        <div id="intermediate-bar" class="progress-bar-fill" style="width: 0%; background: #cc5de8;"></div>
+                    </div>
+                </div>
+                
+                <div class="progress-bar-item">
+                    <div class="progress-bar-label">
+                        <span>Tilde Diacrítica</span>
+                        <span id="diacritica-bar-text">0%</span>
+                    </div>
+                    <div class="progress-bar-track">
+                        <div id="diacritica-bar" class="progress-bar-fill" style="width: 0%; background: #51cf66;"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="motivational-box">
+                <h3>💪 ¡Sigue así!</h3>
+                <p id="progress-motivation">Comienza a practicar para ver tu progreso.</p>
+            </div>
+            
+            <button class="btn btn--outline" onclick="resetProgress()">🔄 Resetear Estadísticas</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
